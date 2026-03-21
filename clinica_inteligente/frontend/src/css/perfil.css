@@ -1,0 +1,108 @@
+.main-content {
+    padding: 5px;
+}
+
+.top-header h1 {
+    margin: 10px;
+}
+
+.profile-card {
+    padding: 15px 25px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.profile-avatar {
+    width: 90px;
+    height: 90px;
+    border: 2px solid #28c76f;
+    border-radius: 50%;
+    padding: 4px;
+    object-fit: contain;
+    background: transparent;
+}
+
+.profile-header h2 {
+    margin: 5px 0; 
+    font-size: 1.4rem;
+}
+
+.badge-paciente {
+    background: #e3fcef;
+    color: #28c76f;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.grid-endereco-detalhes {
+    display: grid;
+    grid-template-columns: 2fr 0.6fr 1.2fr;
+    gap: 10px;
+}
+
+.grid-cep-cidade {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.grid-cep-cidade .detail-group p {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.profile-details {
+    margin-top: 12px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border-top: 2px solid #eee;
+    padding-top: 10px;
+}
+
+.detail-group {
+    margin-bottom: 2px;
+    flex: 1;
+}
+
+.detail-group label {
+    display: block;
+    font-size: 0.75rem;
+    color: #007bff;
+    font-weight: bold;
+    margin-bottom: 1px;
+    text-transform: uppercase;
+}
+
+.detail-group p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #333;
+    background: #f8f9fa;
+    padding: 6px 10px;
+    border-radius: 5px;
+    border: 1px solid #eee;
+    min-height: 20px;
+}
+
+.detail-row {
+    display: flex;
+    gap: 20px;
+}
+
+.full-width {
+    grid-column: span 1;
+}
+
+.sidebar-nav ul li:hover {
+    background-color: #f0f0f0;
+    color: #000 !important;
+}
+
+.sidebar-nav ul li:hover .nav-icon {
+    filter: brightness(0); /* Deixa o ícone preto */
+}

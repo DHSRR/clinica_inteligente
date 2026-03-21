@@ -1,0 +1,26 @@
+.filter-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.filter-bar button {
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.filter-bar button.active {
+    background: #28c76f;
+    color: white;
+    border-color: #28c76f;
+}
+.status-badge {
+    font-size: 0.7rem;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-left: 10px;
+}
+.status-badge.passada { background: #eee; color: #666; }
+.status-badge.futura { background: #e3fcef; color: #28c76f; }
